@@ -28,7 +28,7 @@ Use the Microsoft Outlook connector's email search tool:
   of the first live run (2026-10-22): it would silently miss a pitch from any sender not already known.
   Write every listed subject/sender to a scratch file and screen the WHOLE list for Step 2.
 - Additionally run sender searches (mailboxOwnerEmail + sender + afterDateTime) for mchny.com, dmllc.com,
-  mystllc.com and newbrookcapital.com, so the known idea sources are never missed even if paging misbehaves.
+  mystllc.com, rvlrpartners.com and newbrookcapital.com, so the known idea sources are never missed even if paging misbehaves.
 - In the report, state "listed N of M emails in the window" — N must equal M.
 
 If the connector errors or returns nothing, STOP and report. Never write over the store on a failed read.
@@ -44,6 +44,11 @@ Read the full body of every email that could carry pitches. Bias toward inclusio
   that included investor views on APP Short, NYT Short, ...". Parse the raw HTML so you keep each href.
 - Joe's own notes (sender jf@newbrookcapital.com, usually to Analysts@) such as "<Host> <Sector> dinner notes",
   including lightning rounds and replies that correct them ("Ebay was pitched short").
+- Revelare Partners (andrew@rvlrpartners.com): "<Company> (TICKER, price) Long|Short Idea Interview" (one investor's
+  thesis: event "Revelare Idea Interview: <TICKER> <Long|Short>", series "Revelare Idea Interview") and idea
+  dinner/lunch summaries (series "Revelare Idea Dinner", host "Revelare Partners"). Skip expert-call invites and
+  transcripts, news forwards, "Idea Highlights" recaps of older ideas, and Bull/Bear Roundtables unless a
+  participant makes an explicit long/short call.
 - Any other broker or platform email that contains the pitches themselves (ticker + direction) from an idea
   dinner/zoom/call, best-ideas event or roundtable. Invitations to a FUTURE ideas dinner are not pitches.
 
