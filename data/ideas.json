@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:46:34-05:00",
+ "updated": "2026-12-06T21:46:46-05:00",
  "events": [
   {
    "d": "2026-12-04",
@@ -3501,6 +3501,19 @@
    "id": "2026-03-29-dematteo-resea-dematteo-investor-idea-mtz-long",
    "seen": "2026-10-22T13:38:30-04:00",
    "upd": "2026-10-22T13:38:30-04:00"
+  },
+  {
+   "d": "2026-03-26",
+   "name": "DeMatteo Investor Idea: THEON NA Long",
+   "host": "DeMatteo Research",
+   "series": "DeMatteo Investor Idea",
+   "fmt": "Call",
+   "focus": "Defense",
+   "summary": "Single-investor long idea on THEON NA published to the DeMatteo network; seen in the DeMatteo Idea Performance Update.",
+   "src": "DeMatteo Research <dematteo-research@dmllc.com> | Idea Performance Update as of 12/04/2026 | received 2026-12-06",
+   "id": "2026-03-26-dematteo-resea-dematteo-investor-idea-theon-na-long",
+   "seen": "2026-12-06T21:46:46-05:00",
+   "upd": "2026-12-06T21:46:46-05:00"
   },
   {
    "d": "2026-03-26",
@@ -23749,6 +23762,23 @@
    "id": "2026-03-29-dematteo-resea-dematteo-investor-idea-mtz-long--mtz-l",
    "seen": "2026-10-22T13:38:30-04:00",
    "upd": "2026-10-22T13:40:50-04:00"
+  },
+  {
+   "ev": "2026-03-26-dematteo-resea-dematteo-investor-idea-theon-na-long",
+   "d": "2026-03-26",
+   "tk": "THEON NA",
+   "yf": "THEON.AS",
+   "co": "Theon International",
+   "dir": "Long",
+   "pr": "Undisclosed",
+   "th": "Long idea presented in the DeMatteo network on 3/26/2026 at 28.85; the performance update carries no thesis text.",
+   "px_ref": 28.85,
+   "pitch": "[2026-12-06] Listed in DeMatteo's Idea Performance Update as of 12/04/2026: Long, presented 3/26/2026 at 28.85, 44.10 on 12/4 (+66.04% best performer over the last week list; +44.97% in a second list).",
+   "ext": "a08Uh00000xU557",
+   "src": "DeMatteo Research <dematteo-research@dmllc.com> | Idea Performance Update as of 12/04/2026 | received 2026-12-06",
+   "id": "2026-03-26-dematteo-resea-dematteo-investor-idea-theon-na-long--theon-na-l",
+   "seen": "2026-12-06T21:46:46-05:00",
+   "upd": "2026-12-06T21:46:46-05:00"
   },
   {
    "ev": "2026-03-26-dematteo-resea-dematteo-investor-idea-pypl-long",
