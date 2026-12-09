@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T21:48:36-05:00",
+ "updated": "2026-12-08T21:47:24-05:00",
  "events": [
   {
    "d": "2026-12-04",
@@ -30,6 +30,19 @@
    "id": "2026-12-02-monness-crespi-mch-industrials-idea-dinner",
    "seen": "2026-12-04T21:48:47-05:00",
    "upd": "2026-12-04T21:48:47-05:00"
+  },
+  {
+   "d": "2026-12-02",
+   "name": "DeMatteo Shorts Dinner",
+   "host": "DeMatteo Research",
+   "series": "DeMatteo Shorts Dinner",
+   "fmt": "Dinner",
+   "focus": "Short ideas",
+   "summary": "DeMatteo-hosted shorts dinner on 12/2: shorts on AMPL, CSQR, PHIA NA/PHG and POOL.",
+   "src": "DeMatteo Research <dematteo-research@dmllc.com> | Short Ideas, GPC, HNRG, SPOT, LTH, CMCSA, NYT, GME, SOLS IR, Consumer Ideas, AVGO, MTN - 12/08/2026 | received 2026-12-08",
+   "id": "2026-12-02-dematteo-resea-dematteo-shorts-dinner",
+   "seen": "2026-12-08T21:47:24-05:00",
+   "upd": "2026-12-08T21:47:24-05:00"
   },
   {
    "d": "2026-12-01",
@@ -4910,6 +4923,70 @@
    "id": "2026-12-02-monness-crespi-mch-industrials-idea-dinner--aos-s",
    "seen": "2026-12-04T21:48:47-05:00",
    "upd": "2026-12-04T21:48:47-05:00"
+  },
+  {
+   "ev": "2026-12-02-dematteo-resea-dematteo-shorts-dinner",
+   "d": "2026-12-02",
+   "tk": "POOL",
+   "yf": "POOL",
+   "co": "Pool Corp",
+   "dir": "Short",
+   "pr": "Undisclosed",
+   "th": "Short pitched at DeMatteo's 12/2 shorts dinner; thesis not detailed in the morning note.",
+   "pitch": "[2026-12-08] On December 2nd, we hosted a Shorts dinner that included investor thoughts on AMPL Short, CSQR Short, PHIA NA/PHG Short and POOL Short. If you have questions or would like to discuss any of the names further, please don't hesitate to reach out.",
+   "ext": "a08j7000002j6jMAAQ",
+   "src": "DeMatteo Research <dematteo-research@dmllc.com> | Short Ideas, GPC, HNRG, SPOT, LTH, CMCSA, NYT, GME, SOLS IR, Consumer Ideas, AVGO, MTN - 12/08/2026 | received 2026-12-08",
+   "id": "2026-12-02-dematteo-resea-dematteo-shorts-dinner--pool-s",
+   "seen": "2026-12-08T21:47:24-05:00",
+   "upd": "2026-12-08T21:47:24-05:00"
+  },
+  {
+   "ev": "2026-12-02-dematteo-resea-dematteo-shorts-dinner",
+   "d": "2026-12-02",
+   "tk": "PHIA NA",
+   "yf": "PHIA.AS",
+   "co": "Koninklijke Philips",
+   "dir": "Short",
+   "tag": "also quoted as PHG (US ADR)",
+   "pr": "Undisclosed",
+   "th": "Short pitched at DeMatteo's 12/2 shorts dinner; thesis not detailed in the morning note.",
+   "pitch": "[2026-12-08] On December 2nd, we hosted a Shorts dinner that included investor thoughts on AMPL Short, CSQR Short, PHIA NA/PHG Short and POOL Short. If you have questions or would like to discuss any of the names further, please don't hesitate to reach out.",
+   "ext": "a08j7000002j6jPAAQ",
+   "src": "DeMatteo Research <dematteo-research@dmllc.com> | Short Ideas, GPC, HNRG, SPOT, LTH, CMCSA, NYT, GME, SOLS IR, Consumer Ideas, AVGO, MTN - 12/08/2026 | received 2026-12-08",
+   "id": "2026-12-02-dematteo-resea-dematteo-shorts-dinner--phia-na-s",
+   "seen": "2026-12-08T21:47:24-05:00",
+   "upd": "2026-12-08T21:47:24-05:00"
+  },
+  {
+   "ev": "2026-12-02-dematteo-resea-dematteo-shorts-dinner",
+   "d": "2026-12-02",
+   "tk": "CSQR",
+   "yf": "CSQR",
+   "dir": "Short",
+   "pr": "Undisclosed",
+   "th": "Short pitched at DeMatteo's 12/2 shorts dinner; thesis not detailed in the morning note.",
+   "pitch": "[2026-12-08] On December 2nd, we hosted a Shorts dinner that included investor thoughts on AMPL Short, CSQR Short, PHIA NA/PHG Short and POOL Short. If you have questions or would like to discuss any of the names further, please don't hesitate to reach out.",
+   "ext": "a08j7000002j6jOAAQ",
+   "src": "DeMatteo Research <dematteo-research@dmllc.com> | Short Ideas, GPC, HNRG, SPOT, LTH, CMCSA, NYT, GME, SOLS IR, Consumer Ideas, AVGO, MTN - 12/08/2026 | received 2026-12-08",
+   "id": "2026-12-02-dematteo-resea-dematteo-shorts-dinner--csqr-s",
+   "seen": "2026-12-08T21:47:24-05:00",
+   "upd": "2026-12-08T21:47:24-05:00"
+  },
+  {
+   "ev": "2026-12-02-dematteo-resea-dematteo-shorts-dinner",
+   "d": "2026-12-02",
+   "tk": "AMPL",
+   "yf": "AMPL",
+   "co": "Amplitude",
+   "dir": "Short",
+   "pr": "Undisclosed",
+   "th": "Short pitched at DeMatteo's 12/2 shorts dinner; thesis not detailed in the morning note.",
+   "pitch": "[2026-12-08] On December 2nd, we hosted a Shorts dinner that included investor thoughts on AMPL Short, CSQR Short, PHIA NA/PHG Short and POOL Short. If you have questions or would like to discuss any of the names further, please don't hesitate to reach out.",
+   "ext": "a08j7000002j6jNAAQ",
+   "src": "DeMatteo Research <dematteo-research@dmllc.com> | Short Ideas, GPC, HNRG, SPOT, LTH, CMCSA, NYT, GME, SOLS IR, Consumer Ideas, AVGO, MTN - 12/08/2026 | received 2026-12-08",
+   "id": "2026-12-02-dematteo-resea-dematteo-shorts-dinner--ampl-s",
+   "seen": "2026-12-08T21:47:24-05:00",
+   "upd": "2026-12-08T21:47:24-05:00"
   },
   {
    "ev": "2026-12-01-dematteo-resea-dematteo-consumer-dinner",
