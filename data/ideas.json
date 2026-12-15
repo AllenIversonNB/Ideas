@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-12T21:47:51-05:00",
+ "updated": "2026-12-14T21:47:41-05:00",
  "events": [
+  {
+   "d": "2026-12-14",
+   "name": "Revelare Idea Interview: VEND NO Long",
+   "host": "Revelare Partners",
+   "series": "Revelare Idea Interview",
+   "fmt": "Call",
+   "summary": "An investor shared a long idea on Vend Marketplaces ASA (VEND NO). The presenter sees a highly asymmetric opportunity driven by a significant boost in capital returns, potential divestiture of Adevinta, and consensus estimates coming up.",
+   "src": "Andrew Peters <andrew@rvlrpartners.com> | Vend Marketplaces ASA (VEND NO, NOK 236.60) Long Idea | received 2026-12-14",
+   "id": "2026-12-14-revelare-partn-revelare-idea-interview-vend-no-long",
+   "seen": "2026-12-14T21:47:41-05:00",
+   "upd": "2026-12-14T21:47:41-05:00"
+  },
   {
    "d": "2026-12-10",
    "name": "DeMatteo Investor Idea: MU Short",
@@ -4535,6 +4547,24 @@
   }
  ],
  "ideas": [
+  {
+   "ev": "2026-12-14-revelare-partn-revelare-idea-interview-vend-no-long",
+   "d": "2026-12-14",
+   "tk": "VEND NO",
+   "yf": "VEND.OL",
+   "co": "Vend Marketplaces ASA",
+   "dir": "Long",
+   "pr": "Undisclosed",
+   "th": "Cheapest multiple vs peers despite fastest EBITDA CAGR; capital returns, Adevinta divestiture and rising estimates drive 40%+ upside",
+   "pt": "NOK 345",
+   "px_ref": 236.6,
+   "cat": "4Q26 results (Feb 2027): capital return plan (buybacks/special dividend), cost-cut timing; potential Adevinta divestiture",
+   "pitch": "Price Target: NOK 345\n\nAn investor shared a long idea on Vend Marketplaces ASA (VEND NO). The presenter sees a highly asymmetric opportunity driven by a significant boost in capital returns, potential divestiture of Adevinta, and consensus estimates coming up. Based on Vend’s current conservative multiple against peers despite the fastest EBITDA CAGR, he sees more than 40% upside in the share price in the next 12 months. Vend’s 4Q 2026 results presentation in February 2027 could be the management team’s opportunity to clarify their intention to return capital including continual share repurchases and/or a special dividend, as well as provide more definitive information about the timing of cost cuts.",
+   "src": "Andrew Peters <andrew@rvlrpartners.com> | Vend Marketplaces ASA (VEND NO, NOK 236.60) Long Idea | received 2026-12-14",
+   "id": "2026-12-14-revelare-partn-revelare-idea-interview-vend-no-long--vend-no-l",
+   "seen": "2026-12-14T21:47:41-05:00",
+   "upd": "2026-12-14T21:47:41-05:00"
+  },
   {
    "ev": "2026-12-10-dematteo-resea-dematteo-investor-idea-mu-short",
    "d": "2026-12-10",
