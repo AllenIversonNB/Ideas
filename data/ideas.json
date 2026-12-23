@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:47:35-05:00",
+ "updated": "2026-12-22T21:47:47-05:00",
  "events": [
   {
    "d": "2026-12-18",
@@ -63,6 +63,20 @@
    "id": "2026-12-15-morgan-stanley-morgan-stanley-software-research-lunch",
    "seen": "2026-12-15T21:50:10-05:00",
    "upd": "2026-12-15T21:50:10-05:00"
+  },
+  {
+   "d": "2026-12-15",
+   "name": "DeMatteo Industrial Idea Forum",
+   "host": "DeMatteo Research",
+   "series": "DeMatteo Industrial Idea Forum",
+   "fmt": "Discussion",
+   "focus": "Industrials",
+   "presenters": "Investors (undisclosed)",
+   "summary": "DeMatteo-hosted industrial idea forum on 12/15: longs on CSL, DCI and GVA; short on CF.",
+   "src": "DeMatteo Research <dematteo-research@dmllc.com> | LTL/Trucking Call, HSIC Call, Industrial Ideas, SOLS, GOOGL, CCL/NCLH, DPC, CALM/VITL Replay - 12/22/2026 | received 2026-12-22",
+   "id": "2026-12-15-dematteo-resea-dematteo-industrial-idea-forum",
+   "seen": "2026-12-22T21:47:47-05:00",
+   "upd": "2026-12-22T21:47:47-05:00"
   },
   {
    "d": "2026-12-14",
@@ -5254,6 +5268,70 @@
    "upd": "2026-12-15T21:50:10-05:00"
   },
   {
+   "ev": "2026-12-15-dematteo-resea-dematteo-industrial-idea-forum",
+   "d": "2026-12-15",
+   "tk": "GVA",
+   "yf": "GVA",
+   "co": "Granite Construction",
+   "dir": "Long",
+   "pr": "Undisclosed",
+   "th": "Long GVA discussed at DeMatteo industrial idea forum (12/15); no thesis detail in the note.",
+   "pitch": "[2026-12-22] On December 15th, we hosted an Industrial idea forum that included views on CF Short, CSL Long, DCI Long and GVA Long. If you have any questions or would like to discuss any of the ideas further, please don't hesitate to reach out.",
+   "ext": "a08j7000004WQMsAAO",
+   "src": "DeMatteo Research <dematteo-research@dmllc.com> | LTL/Trucking Call, HSIC Call, Industrial Ideas, SOLS, GOOGL, CCL/NCLH, DPC, CALM/VITL Replay - 12/22/2026 | received 2026-12-22",
+   "id": "2026-12-15-dematteo-resea-dematteo-industrial-idea-forum--gva-l",
+   "seen": "2026-12-22T21:47:47-05:00",
+   "upd": "2026-12-22T21:47:47-05:00"
+  },
+  {
+   "ev": "2026-12-15-dematteo-resea-dematteo-industrial-idea-forum",
+   "d": "2026-12-15",
+   "tk": "DCI",
+   "yf": "DCI",
+   "co": "Donaldson",
+   "dir": "Long",
+   "pr": "Undisclosed",
+   "th": "Long DCI discussed at DeMatteo industrial idea forum (12/15); no thesis detail in the note.",
+   "pitch": "[2026-12-22] On December 15th, we hosted an Industrial idea forum that included views on CF Short, CSL Long, DCI Long and GVA Long. If you have any questions or would like to discuss any of the ideas further, please don't hesitate to reach out.",
+   "ext": "a08j7000004WQMrAAO",
+   "src": "DeMatteo Research <dematteo-research@dmllc.com> | LTL/Trucking Call, HSIC Call, Industrial Ideas, SOLS, GOOGL, CCL/NCLH, DPC, CALM/VITL Replay - 12/22/2026 | received 2026-12-22",
+   "id": "2026-12-15-dematteo-resea-dematteo-industrial-idea-forum--dci-l",
+   "seen": "2026-12-22T21:47:47-05:00",
+   "upd": "2026-12-22T21:47:47-05:00"
+  },
+  {
+   "ev": "2026-12-15-dematteo-resea-dematteo-industrial-idea-forum",
+   "d": "2026-12-15",
+   "tk": "CSL",
+   "yf": "CSL",
+   "co": "Carlisle Companies",
+   "dir": "Long",
+   "pr": "Undisclosed",
+   "th": "Long CSL discussed at DeMatteo industrial idea forum (12/15); no thesis detail in the note.",
+   "pitch": "[2026-12-22] On December 15th, we hosted an Industrial idea forum that included views on CF Short, CSL Long, DCI Long and GVA Long. If you have any questions or would like to discuss any of the ideas further, please don't hesitate to reach out.",
+   "ext": "a08j7000004WQBaAAO",
+   "src": "DeMatteo Research <dematteo-research@dmllc.com> | LTL/Trucking Call, HSIC Call, Industrial Ideas, SOLS, GOOGL, CCL/NCLH, DPC, CALM/VITL Replay - 12/22/2026 | received 2026-12-22",
+   "id": "2026-12-15-dematteo-resea-dematteo-industrial-idea-forum--csl-l",
+   "seen": "2026-12-22T21:47:47-05:00",
+   "upd": "2026-12-22T21:47:47-05:00"
+  },
+  {
+   "ev": "2026-12-15-dematteo-resea-dematteo-industrial-idea-forum",
+   "d": "2026-12-15",
+   "tk": "CF",
+   "yf": "CF",
+   "co": "CF Industries",
+   "dir": "Short",
+   "pr": "Undisclosed",
+   "th": "Short CF discussed at DeMatteo industrial idea forum (12/15); no thesis detail in the note.",
+   "pitch": "[2026-12-22] On December 15th, we hosted an Industrial idea forum that included views on CF Short, CSL Long, DCI Long and GVA Long. If you have any questions or would like to discuss any of the ideas further, please don't hesitate to reach out.",
+   "ext": "a08j7000004WQBbAAO",
+   "src": "DeMatteo Research <dematteo-research@dmllc.com> | LTL/Trucking Call, HSIC Call, Industrial Ideas, SOLS, GOOGL, CCL/NCLH, DPC, CALM/VITL Replay - 12/22/2026 | received 2026-12-22",
+   "id": "2026-12-15-dematteo-resea-dematteo-industrial-idea-forum--cf-s",
+   "seen": "2026-12-22T21:47:47-05:00",
+   "upd": "2026-12-22T21:47:47-05:00"
+  },
+  {
    "ev": "2026-12-14-revelare-partn-revelare-idea-interview-vend-no-long",
    "d": "2026-12-14",
    "tk": "VEND NO",
@@ -8079,13 +8157,13 @@
    "yf": "NCLH",
    "dir": "Long",
    "pr": "Undisclosed",
-   "th": "Long idea on Norwegian Cruise Line from DeMatteo gaming/leisure forum; no detail in note.",
-   "pitch": "[2026-11-04] On October 29th, we hosted a Gaming, Lodging & Leisure Idea Forum that included views on BYD Long, LTH Long, LTH Short, LTMC IM Long, NCLH Long and WYNN Long.",
+   "th": "New management team should right the ship, driving revenue improvement through better pricing and itineraries.",
+   "pitch": "[2026-11-04] On October 29th, we hosted a Gaming, Lodging & Leisure Idea Forum that included views on BYD Long, LTH Long, LTH Short, LTMC IM Long, NCLH Long and WYNN Long.\n\n[2026-12-22] CCL reported good earnings and said nearly two-thirds of 2027 cruises are already sold, despite high prices. In this vein, we had NCLH Long discussed with an investor expecting the new management team to right the ship and drive improvements in revenue from better pricing and itineraries.",
    "ext": "a08Uh00001KmEHkIAN",
-   "src": "DeMatteo Research <dematteo-research@dmllc.com> | GLL Ideas ... - 11/04/2026 | received 2026-11-04",
+   "src": "DeMatteo Research <dematteo-research@dmllc.com> | GLL Ideas ... - 11/04/2026 | received 2026-11-04 || DeMatteo Research <dematteo-research@dmllc.com> | LTL/Trucking Call, HSIC Call, Industrial Ideas, SOLS, GOOGL, CCL/NCLH, DPC, CALM/VITL Replay - 12/22/2026 | received 2026-12-22",
    "id": "2026-10-29-dematteo-resea-dematteo-gaming-lodging-leisure-idea-forum--nclh-l",
    "seen": "2026-11-04T21:50:17-05:00",
-   "upd": "2026-11-04T21:50:17-05:00"
+   "upd": "2026-12-22T21:47:47-05:00"
   },
   {
    "ev": "2026-10-29-dematteo-resea-dematteo-gaming-lodging-leisure-idea-forum",
