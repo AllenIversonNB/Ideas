@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-26T21:49:17-05:00",
+ "updated": "2026-12-27T21:47:29-05:00",
  "events": [
+  {
+   "d": "2026-12-27",
+   "name": "Revelare Idea Interview: ZG Long",
+   "host": "Revelare Partners",
+   "series": "Revelare Idea Interview",
+   "fmt": "Call",
+   "summary": "The presenter is long Zillow Group (ZG), which at his $28 reference price is down 62% from its December 2025 high and trades at 7.0x his adjusted EBITDA estimate. Zillow has a powerful moat, with more than 200 million monthly users and mostly unpaid direct traffic, and he expects AI to speed up product development and cut costs. The key to his thesis is Rentals, a fast-growing business he believes is worth roughly Zillow’s entire market cap. Valuing each business separately and weighting his bear, base and bull cases, he gets to $55.24 a share in three years, nearly double the reference price.",
+   "src": "Andrew Peters <andrew@rvlrpartners.com> (fwd by Joe Flaum <jf@newbrookcapital.com>) | Zillow Group, Inc. (ZG, $28.00) Long Idea - Owning a rental thesis. | received 2026-12-27",
+   "id": "2026-12-27-revelare-partn-revelare-idea-interview-zg-long",
+   "seen": "2026-12-27T21:47:29-05:00",
+   "upd": "2026-12-27T21:47:29-05:00"
+  },
   {
    "d": "2026-12-24",
    "name": "DeMatteo Investor Idea: RF FP Long",
@@ -4702,6 +4714,23 @@
   }
  ],
  "ideas": [
+  {
+   "ev": "2026-12-27-revelare-partn-revelare-idea-interview-zg-long",
+   "d": "2026-12-27",
+   "tk": "ZG",
+   "yf": "ZG",
+   "co": "Zillow Group, Inc.",
+   "dir": "Long",
+   "pr": "Undisclosed",
+   "th": "Down 62% at 7x EBITDA; fast-growing Rentals alone is worth roughly the whole market cap; weighted SOTP nearly doubles in 3 yrs",
+   "pt": "$55.24",
+   "px_ref": 28.0,
+   "pitch": "Price Target: $55.24\n\nThe presenter is long Zillow Group (ZG), which at his $28 reference price is down 62% from its December 2025 high and trades at 7.0x his adjusted EBITDA estimate. Zillow has a powerful moat, with more than 200 million monthly users and mostly unpaid direct traffic, and he expects AI to speed up product development and cut costs. The key to his thesis is Rentals, a fast-growing business he believes is worth roughly Zillow’s entire market cap. Valuing each business separately and weighting his bear, base and bull cases, he gets to $55.24 a share in three years, nearly double the reference price.\n\nThe presenter has had a strong track record of sharing Single Stock Ideas with Revelare. We interviewed him on NAVN and OSCR as long ideas. NAVN was the single best performing Idea published by Revelare in 2026.",
+   "src": "Andrew Peters <andrew@rvlrpartners.com> (fwd by Joe Flaum <jf@newbrookcapital.com>) | Zillow Group, Inc. (ZG, $28.00) Long Idea - Owning a rental thesis. | received 2026-12-27",
+   "id": "2026-12-27-revelare-partn-revelare-idea-interview-zg-long--zg-l",
+   "seen": "2026-12-27T21:47:29-05:00",
+   "upd": "2026-12-27T21:47:29-05:00"
+  },
   {
    "ev": "2026-12-24-dematteo-resea-dematteo-investor-idea-rf-fp-long",
    "d": "2026-12-24",
