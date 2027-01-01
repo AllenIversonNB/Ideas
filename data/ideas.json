@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T21:47:08-05:00",
+ "updated": "2026-12-31T21:47:34-05:00",
  "events": [
   {
    "d": "2026-12-27",
@@ -5451,13 +5451,13 @@
    "co": "iShares 20+ Year Treasury Bond ETF",
    "dir": "Long",
    "pr": "Undisclosed",
-   "th": "Long TLT discussed at DeMatteo generalist idea dinner (12/16); no thesis detail in the note.",
-   "pitch": "[2026-12-29] On December 16th, we hosted a generalist idea dinner that included investor views on BWXT Long, ESE Long, GLNG Long, KVYO Long, TLT Long and VIA Long.",
+   "th": "Expects the Fed to shift to a more neutral stance in Q1'27, which should bring long rates in and lift TLT after the 10-year's move above 5%.",
+   "pitch": "[2026-12-29] On December 16th, we hosted a generalist idea dinner that included investor views on BWXT Long, ESE Long, GLNG Long, KVYO Long, TLT Long and VIA Long.\n\n[2026-12-31] TLT is falling as the US 10-year tests above 5.15% (6-week high). We recently had an investor discuss TLT Long expecting the Fed to move to a more neutral stance in Q1'27 which should see rates come in.",
    "ext": "a08j7000004qSpBAAU",
-   "src": "DeMatteo Research <dematteo-research@dmllc.com> | Generalist Ideas, Homebuilder Call, CRWV, HNRG, SHA0 GR, NCLH - 12/29/2026 | received 2026-12-29",
+   "src": "DeMatteo Research <dematteo-research@dmllc.com> | Generalist Ideas, Homebuilder Call, CRWV, HNRG, SHA0 GR, NCLH - 12/29/2026 | received 2026-12-29 || DeMatteo Research <dematteo-research@dmllc.com> | SIG Replay, TLT, Copper, FLEX,  Generalist Ideas, Homebuilder Replay - 12/31/2026 | received 2026-12-31",
    "id": "2026-12-16-dematteo-resea-dematteo-generalist-dinner--tlt-l",
    "seen": "2026-12-29T21:50:03-05:00",
-   "upd": "2026-12-29T21:50:03-05:00"
+   "upd": "2026-12-31T21:47:34-05:00"
   },
   {
    "ev": "2026-12-16-dematteo-resea-dematteo-generalist-dinner",
@@ -7817,13 +7817,13 @@
    "co": "Flex",
    "dir": "Long",
    "pr": "Undisclosed",
-   "th": "Pitched at DeMatteo TMT/Hardware Dinner (write-up on DeMatteo portal)",
-   "pitch": "[2026-11-23] On November 17th, we hosted a TMT/Hardware dinner that included investor views on FLEX Long, RIOT Long, SNDK Long and VIAV Long. If you have any questions or would like to connect further on any ideas, please don't hesitate to reach out.",
+   "th": "Axiom AI-business spin (set for 1/4/27) should unlock significant value and let the stock rerate higher, per investors who pitched it.",
+   "pitch": "[2026-11-23] On November 17th, we hosted a TMT/Hardware dinner that included investor views on FLEX Long, RIOT Long, SNDK Long and VIAV Long. If you have any questions or would like to connect further on any ideas, please don't hesitate to reach out.\n\n[2026-12-31] FLEX's spinoff of its AI business, Axiom, is set for Monday 01/04 before the market open. We had FLEX Long discussed a couple times this year with investors seeing the spin as unlocking significant value that should allow the stock to rerate higher.",
    "ext": "a08j7000001aoXNAAY",
-   "src": "DeMatteo Research <dematteo-research@dmllc.com> | TMT/Hardware Ideas, GPN, CRWD, DASH, BURL, DELL - 11/23/2026 | received 2026-11-23",
+   "src": "DeMatteo Research <dematteo-research@dmllc.com> | TMT/Hardware Ideas, GPN, CRWD, DASH, BURL, DELL - 11/23/2026 | received 2026-11-23 || DeMatteo Research <dematteo-research@dmllc.com> | SIG Replay, TLT, Copper, FLEX,  Generalist Ideas, Homebuilder Replay - 12/31/2026 | received 2026-12-31",
    "id": "2026-11-17-dematteo-resea-dematteo-tmt-hardware-dinner--flex-l",
    "seen": "2026-11-23T21:47:26-05:00",
-   "upd": "2026-11-23T21:47:26-05:00"
+   "upd": "2026-12-31T21:47:34-05:00"
   },
   {
    "ev": "2026-11-16-monness-crespi-mch-special-situations-idea-dinner",
@@ -16353,13 +16353,13 @@
    "co": "First Quantum Minerals",
    "dir": "Long",
    "pr": "Undisclosed",
-   "th": "Pitched at DeMatteo Metals & Mining Idea Forum (write-up on DeMatteo portal)",
-   "pitch": "[2026-08-26] On 8/20 we hosted a Metals & Mining idea forum that included views on AG Long, B Long, FCX Long, FM CN Long, HCC Long and RS Short.",
+   "th": "Bullish copper view: end-market demand keeps rising, which should benefit the miner, per investors who pitched it at the forum.",
+   "pitch": "[2026-08-26] On 8/20 we hosted a Metals & Mining idea forum that included views on AG Long, B Long, FCX Long, FM CN Long, HCC Long and RS Short.\n\n[2026-12-31] Copper is up as there is talks of a tariff on refined copper starting in January 2027. We have had FCX Long and FM CN Long discussed earlier this year as investors shared their bullish views around copper as end market demand continues to go up.",
    "ext": "a08Uh00001D8n70IAB",
-   "src": "DeMatteo Research <dematteo-research@dmllc.com> | Metal & Mining Ideas, PM ideas, NCNO, NKE/DKS, Beverages, WSM, CRM, OKTA, SNPS, VEEV, COCO, Generalist Ideas, BURL, DG - 08/26/2026 | received 2026-08-26",
+   "src": "DeMatteo Research <dematteo-research@dmllc.com> | Metal & Mining Ideas, PM ideas, NCNO, NKE/DKS, Beverages, WSM, CRM, OKTA, SNPS, VEEV, COCO, Generalist Ideas, BURL, DG - 08/26/2026 | received 2026-08-26 || DeMatteo Research <dematteo-research@dmllc.com> | SIG Replay, TLT, Copper, FLEX,  Generalist Ideas, Homebuilder Replay - 12/31/2026 | received 2026-12-31",
    "id": "2026-08-20-dematteo-resea-dematteo-metals-mining-idea-forum--fm-cn-l",
    "seen": "2026-10-22T13:27:30-04:00",
-   "upd": "2026-10-22T13:27:30-04:00"
+   "upd": "2026-12-31T21:47:34-05:00"
   },
   {
    "ev": "2026-08-20-dematteo-resea-dematteo-metals-mining-idea-forum",
@@ -16370,12 +16370,12 @@
    "dir": "Long",
    "pr": "Undisclosed",
    "th": "Sees supply constrained copper driving upside as the company starts to bring its Grasberg mine back online",
-   "pitch": "[2026-08-26] On 8/20 we hosted a Metals & Mining idea forum that included views on AG Long, B Long, FCX Long, FM CN Long, HCC Long and RS Short.\n\n[2026-09-04] We recently had FCX Long discussed in August with an investor seeing supply constrained copper driving upside as the company starts to bring its Grasberg mine back online.\n\n[2026-09-11] We recently had FCX Long discussed with an investor seeing the company as well positioned to benefit from the supply deficit in copper, which should help to drive a long tail of demand as the company fixes Grasberg and brings the mine back online.",
+   "pitch": "[2026-08-26] On 8/20 we hosted a Metals & Mining idea forum that included views on AG Long, B Long, FCX Long, FM CN Long, HCC Long and RS Short.\n\n[2026-09-04] We recently had FCX Long discussed in August with an investor seeing supply constrained copper driving upside as the company starts to bring its Grasberg mine back online.\n\n[2026-09-11] We recently had FCX Long discussed with an investor seeing the company as well positioned to benefit from the supply deficit in copper, which should help to drive a long tail of demand as the company fixes Grasberg and brings the mine back online.\n\n[2026-12-31] Copper is up as there is talks of a tariff on refined copper starting in January 2027. We have had FCX Long and FM CN Long discussed earlier this year as investors shared their bullish views around copper as end market demand continues to go up.",
    "ext": "a08Uh00001D8n72IAB",
-   "src": "DeMatteo Research <dematteo-research@dmllc.com> | Metal & Mining Ideas, PM ideas, NCNO, NKE/DKS, Beverages, WSM, CRM, OKTA, SNPS, VEEV, COCO, Generalist Ideas, BURL, DG - 08/26/2026 | received 2026-08-26",
+   "src": "DeMatteo Research <dematteo-research@dmllc.com> | Metal & Mining Ideas, PM ideas, NCNO, NKE/DKS, Beverages, WSM, CRM, OKTA, SNPS, VEEV, COCO, Generalist Ideas, BURL, DG - 08/26/2026 | received 2026-08-26 || DeMatteo Research <dematteo-research@dmllc.com> | SIG Replay, TLT, Copper, FLEX,  Generalist Ideas, Homebuilder Replay - 12/31/2026 | received 2026-12-31",
    "id": "2026-08-20-dematteo-resea-dematteo-metals-mining-idea-forum--fcx-l",
    "seen": "2026-10-22T13:27:30-04:00",
-   "upd": "2026-10-22T13:27:30-04:00"
+   "upd": "2026-12-31T21:47:34-05:00"
   },
   {
    "ev": "2026-08-20-dematteo-resea-dematteo-metals-mining-idea-forum",
@@ -18471,12 +18471,12 @@
    "dir": "Long",
    "pr": "Undisclosed",
    "th": "Sees the tax-free spin as a catalyst for the stock and expected the upcoming Analyst Day in October to shed some light on financials and capital allocation",
-   "pitch": "[2026-07-31] On 07/30 we published new idea from a portfolio manager dinner that included AKAM Long, FLEX Long, HUT Long, INTC Long, SNX Long and TEL Long.\n\n[2026-09-15] We had FLEX Long discussed in July with an investor seeing the tax-free spin as a catalyst for the stock and expected the upcoming Analyst Day in October to shed some light on financials and capital allocation.",
+   "pitch": "[2026-07-31] On 07/30 we published new idea from a portfolio manager dinner that included AKAM Long, FLEX Long, HUT Long, INTC Long, SNX Long and TEL Long.\n\n[2026-09-15] We had FLEX Long discussed in July with an investor seeing the tax-free spin as a catalyst for the stock and expected the upcoming Analyst Day in October to shed some light on financials and capital allocation.\n\n[2026-12-31] FLEX's spinoff of its AI business, Axiom, is set for Monday 01/04 before the market open. We had FLEX Long discussed a couple times this year with investors seeing the spin as unlocking significant value that should allow the stock to rerate higher.",
    "ext": "a08Uh00001AY7gkIAD",
-   "src": "DeMatteo Research <dematteo-research@dmllc.com> | PM Ideas, VVV/DRVN, VIRT, LPLA, SPSC, RDDT, ABNB, LIND, AEIS, POWL, TTI - 07/31/2026 | received 2026-07-31",
+   "src": "DeMatteo Research <dematteo-research@dmllc.com> | PM Ideas, VVV/DRVN, VIRT, LPLA, SPSC, RDDT, ABNB, LIND, AEIS, POWL, TTI - 07/31/2026 | received 2026-07-31 || DeMatteo Research <dematteo-research@dmllc.com> | SIG Replay, TLT, Copper, FLEX,  Generalist Ideas, Homebuilder Replay - 12/31/2026 | received 2026-12-31",
    "id": "2026-07-27-dematteo-resea-dematteo-portfolio-manager-dinner--flex-l",
    "seen": "2026-10-22T13:27:30-04:00",
-   "upd": "2026-10-22T13:27:30-04:00"
+   "upd": "2026-12-31T21:47:34-05:00"
   },
   {
    "ev": "2026-07-27-dematteo-resea-dematteo-portfolio-manager-dinner",
